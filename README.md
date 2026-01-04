@@ -1,8 +1,8 @@
-#Clothline Chatbot (Turkey)
+Clothline Chatbot (Turkey)
 
 A smart AI chatbot for Clothline, designed specifically for the Turkish market, providing customer support, product guidance, and personalized shopping assistance. Built with multilingual NLP capabilities and an interactive interface, this chatbot enhances customer experience while automating routine inquiries.
 
-#Features
+Features
 
 Localized for Turkey – Supports Turkish language and regional context
 
@@ -14,7 +14,7 @@ Streamlit-based UI – User-friendly web interface for seamless interaction
 
 Scalable design – Easily extendable to additional products, languages, and marketplaces
 
-#Tech Stack
+Tech Stack
 
 Python – Backend logic
 
